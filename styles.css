@@ -1,0 +1,174 @@
+/* === Estilos generales === */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom, #fdeef4, #ffffff); /* degradé rosa muy suave a blanco */
+  color: #333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* === Navbar === */
+.navbar {
+  background: linear-gradient(90deg, #ff66a3, #ff4d94);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+}
+
+.navbar-brand, .nav-link {
+  color: #ffffff !important;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #ffe0f0 !important;
+}
+
+/* === Carrusel === */
+#carruselZapatos {
+  margin: 50px auto;
+  max-width: 1000px;
+  border-radius: 20px;
+  padding: 10px;
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(10px); /* efecto glass */
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+  overflow: hidden;
+}
+
+.carrusel-img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: transform 0.5s ease;
+}
+
+.carrusel-img:hover {
+  transform: scale(1.03);
+}
+
+/* Responsive Carrusel */
+@media (max-width: 768px) {
+  .carrusel-img {
+    height: 400px;
+  }
+}
+
+@media (max-width: 480px) {
+  .carrusel-img {
+    height: 350px;
+  }
+}
+
+/* === Secciones y títulos === */
+h2 {
+  color: #ff4d94;
+  font-weight: 700;
+  margin-bottom: 25px;
+  border-bottom: 3px solid #ffccd9;
+  display: inline-block;
+  padding-bottom: 6px;
+  letter-spacing: 1px;
+}
+
+section {
+  padding: 60px 20px;
+}
+
+/* === Tarjetas productos === */
+.hover-card {
+  transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(8px); /* glassmorphism */
+  border: 1px solid rgba(255,77,148,0.3);
+  border-radius: 18px;
+  padding: 20px;
+}
+
+.hover-card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+  background: rgba(255,255,255,0.85);
+}
+
+.card-title {
+  color: #ff4d94;
+  font-weight: 600;
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+}
+
+.card-text {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* === Botones === */
+.btn-dark {
+  background: linear-gradient(135deg, #ff66a3, #ff4d94);
+  border: none;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 30px;
+  padding: 10px 25px;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+.btn-dark:hover {
+  background: linear-gradient(135deg, #e05591, #d13a7f);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* === Footer === */
+footer {
+  background: linear-gradient(90deg, #ff4d94, #ff4d94);
+  color: #ffffff;
+  text-align: center;
+  padding: 25px 0;
+  font-size: 0.95rem;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+footer a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+footer a:hover {
+  color: #ffe0f0;
+}
+
+/* === Tabla carrito === */
+.table-hover tbody tr:hover {
+  background-color: #ffe6f5;
+  transition: background-color 0.3s;
+}
+
+/* === Iconos sección ofrecemos === */
+.icono-ofrecemos {
+  font-size: 3.2rem;
+  color: #ff4d94;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.icono-ofrecemos:hover {
+  transform: scale(1.15);
+  color: #ff66a3;
+}
+
+/* === Sombras generales === */
+.shadow {
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12) !important;
+}
+
+
+
+
